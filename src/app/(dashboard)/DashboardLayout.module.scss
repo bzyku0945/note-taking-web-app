@@ -1,0 +1,38 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+    main {
+        flex: 1;
+    }
+
+    nav {
+        display: flex;
+
+        a {
+            flex: 1;
+            text-align: center;
+            padding: 12px;
+
+            &:hover {
+                background-color: #232530;
+            }
+        }
+
+    }
+
+    @media (min-width: 768px) {
+        flex-direction: row;
+
+        .content {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+       nav {
+            display: none;
+        }
+    }
+}

@@ -1,14 +1,23 @@
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+$global-md: 768px;
+
+:root {
+  --background: #FFF;
+  --foreground: #0E121B;
+  --header: #F3F5F8
+
+  
 }
+@media (prefers-color-scheme: dark) { 
+  :root {
+    --background: #0E121B;
+    --foreground: #E0E4EA; 
+    --header: #232530;
+
+    
+    --border: #232530;
+  }
+}  
 
 html,
 body {
@@ -35,8 +44,13 @@ a {
   text-decoration: none;
 }
 
+
+
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;
   }
 }
+
+

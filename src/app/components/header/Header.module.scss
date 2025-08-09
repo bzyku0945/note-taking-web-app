@@ -1,0 +1,72 @@
+
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  background-color: var(--header);
+
+
+  h1 {
+    display: none;
+  }
+
+  .searchBar {
+    display: none;
+  }
+
+  @media (min-width: 768px) {
+    h1 {
+      display: inline;
+    }
+
+    .searchBar {
+      display: flex;
+    }
+  }
+}
+
+
+
+// .header {
+//   display: flex;
+//   align-items: center;
+//   justify-content: space-between;
+//   padding: 12px 16px;
+//   background-color: var(--header);
+//   border-bottom: 1px solid #232530;
+
+//   h1 {
+//     display: none;
+//     font-size: 24px;
+//   }
+
+//   .searchBar {
+//     display: none;
+//     align-items: center;
+//     gap: 16px;
+
+//     &__inputWrapper {
+//       display: flex;
+//       align-items: center;
+//       gap: 8px;
+//       padding: 12px 16px;
+
+//       border-radius: 8px;
+//       border: 1px solid #525866;
+
+//       input {
+//         font-size: 14px;
+//         background-color: transparent;
+//         border: none;
+//         outline: none;
+//       }
+//     }
+
+//     @media (min-width: 768px) {
+//       .searchBar {
+//         display: flex;
+//       }
+//     }
+//   }
+// }
